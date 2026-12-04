@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "508589278494",
+    "firebase_url": "https://healthly-ca23b-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "healthly-ca23b",
+    "storage_bucket": "healthly-ca23b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508589278494:android:0787adeeb2f1fa98e7f50f",
+        "android_client_info": {
+          "package_name": "com.example.healthly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYlgFOzeKplJPgrQLxTA19Lh9FqTTBx6A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

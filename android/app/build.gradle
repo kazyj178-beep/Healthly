@@ -1,0 +1,60 @@
+plugins {
+    id 'com.android.application'
+    id 'kotlin-android'
+    id 'com.google.gms.google-services'
+    id 'dev.flutter.flutter-gradle-plugin'
+}
+
+android {
+    namespace 'com.example.healthly'
+
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.example.healthly'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+        coreLibraryDesugaringEnabled true // ✅ enable desugaring
+    }
+
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+            shrinkResources false
+        }
+    }
+}
+
+dependencies {
+    // 🔥 Firebase BOM (version manager)
+    implementation platform('com.google.firebase:firebase-bom:34.7.0')
+
+    // ✅ Firebase Analytics (base requirement)
+    implementation 'com.google.firebase:firebase-analytics'
+
+    // ➕ Add these ONLY if needed
+    // implementation 'com.google.firebase:firebase-auth'
+    // implementation 'com.google.firebase:firebase-firestore'
+    // implementation 'com.google.firebase:firebase-database'
+    // implementation 'com.google.firebase:firebase-messaging'
+
+    // ✅ Core library desugaring dependency (needed for flutter_local_notifications)
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.4'
+
+}
+
+flutter {
+    source '../..'
+}
