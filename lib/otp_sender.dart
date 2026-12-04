@@ -3,7 +3,7 @@ import 'package:mailer/smtp_server.dart';
 
 Future<void> sendEmailOTP(String toEmail, int otp) async {
   // Your Gmail credentials (use App Password)
-  String username = 'kishanskadam4@gmail.com';
+  String username = 'example@gmail.com';
   String password = 'ojgy leww zsjd lxpb'; // Generate this in Gmail
 
   final smtpServer = gmail(username, password);
