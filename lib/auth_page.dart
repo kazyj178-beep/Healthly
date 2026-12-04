@@ -48,8 +48,8 @@ class _AuthPageState extends State<AuthPage> {
         return;
       }
 
-      if (email == "kazyj178@gmail.com" &&
-          adminPassword == "9844732406") {
+      if (email == "example@gmail.com" &&
+          adminPassword == "xyz") {
         Navigator.pushReplacement(
           context,
           MaterialPageRoute(builder: (_) => AdminDashboardPage()),
