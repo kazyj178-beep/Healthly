@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_database/firebase_database.dart';
-import 'dashboard_page.dart'; // 👈 MAKE SURE THIS EXISTS
+import 'dashboard_page.dart'; 
 
 class LoginPasswordPage extends StatefulWidget {
   final String email;
@@ -42,7 +42,7 @@ class _LoginPasswordPageState extends State<LoginPasswordPage> {
       if (snap.exists && snap.value.toString() == password) {
         if (!mounted) return;
 
-        // ✅ SUCCESS → DASHBOARD
+     
         Navigator.pushReplacement(
           context,
           MaterialPageRoute(
